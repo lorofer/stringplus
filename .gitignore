@@ -1,0 +1,6 @@
+.vscode
+obj
+report
+s21_string.a
+*.o
+*.out
